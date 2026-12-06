@@ -4,7 +4,6 @@ DocuBot is a document question-answering app built with React, TypeScript, FastA
 
 This is my independent implementation, inspired by a document-search project I worked on with a team during an HPS hackathon. The repository ships fictional demo documents and a fictional employee profile. The employee index builder is included for experimentation.
 
-![
 
 *Local demo with fictional documents and mocked Gemini responses. The scores shown here come from the test vectors.*
 
