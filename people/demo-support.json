@@ -1,0 +1,8 @@
+{
+  "name": "Jamie Example",
+  "role": "Support engineer",
+  "email": "jamie@example.com",
+  "skills": ["technical writing", "incident triage"],
+  "projects": ["Northstar help desk"],
+  "bio": "Fictional sample profile for the employee index builder."
+}
